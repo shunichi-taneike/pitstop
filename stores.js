@@ -72,6 +72,10 @@ window.CHAINS = {
   "icon": "stores/bikkuri/icon.png",
   "color": "#009944"
  },
+ "神戸屋キッチン": {
+  "icon": "stores/kobeya_kitchen/icon.png",
+  "color": "#9a8540"
+ },
  "スシロー": {
   "icon": "stores/sushiro/icon.png",
   "color": "#c8102e"
@@ -13514,6 +13518,74 @@ window.STORES = [
   "table_seats": false,
   "facilities": "モーニング / WEB来店予約 / ネット注文 / 宅配 / テイクアウト / Wi-Fi / コンセント席 / ベビーシート / 多目的トイレ / クレジット / 電子マネー / QRコード決済 / 自動精算機 / 駐車場 36台",
   "url": "https://www.bikkuri-donkey.com/shop/shop_1081/"
+ },
+ {
+  "id": "kobeya_kitchen_聖蹟桜ケ丘店",
+  "chain": "神戸屋キッチン",
+  "name": "神戸屋キッチン 聖蹟桜ケ丘店",
+  "city": "多摩市",
+  "address": "東京都多摩市関戸1-10-1 京王百貨店1F",
+  "phone": "042-311-3531",
+  "hours": "月〜土 10:00-20:00 / 日・祝 10:00-19:30",
+  "lat": 35.651123,
+  "lng": 139.447174,
+  "is_24h": false,
+  "drive_thru": false,
+  "kids_menu": false,
+  "table_seats": false,
+  "facilities": "駐車場: 有(京王百貨店駐車場) / 店内飲食 / テイクアウト / パン / サンドイッチ / 洋菓子 / 決済: 現金/クレジットカード/電子マネー/コード決済",
+  "url": "https://www.kobeya.co.jp/locations?brand=%E7%A5%9E%E6%88%B8%E5%B1%8B%E3%82%AD%E3%83%83%E3%83%81%E3%83%B3"
+ },
+ {
+  "id": "kobeya_kitchen_ルミネ荻窪店",
+  "chain": "神戸屋キッチン",
+  "name": "神戸屋キッチン ルミネ荻窪店",
+  "city": "杉並区",
+  "address": "東京都杉並区上荻1-7-1 ルミネ荻窪B1F",
+  "phone": "03-5347-0430",
+  "hours": "10:00-20:30",
+  "lat": 35.704803,
+  "lng": 139.620926,
+  "is_24h": false,
+  "drive_thru": false,
+  "kids_menu": false,
+  "table_seats": false,
+  "facilities": "駐車場: 有(ルミネ駐車場) / テイクアウト / パン / サンドイッチ / 決済: 現金/クレジットカード/電子マネー/コード決済",
+  "url": "https://www.kobeya.co.jp/locations?brand=%E7%A5%9E%E6%88%B8%E5%B1%8B%E3%82%AD%E3%83%83%E3%83%81%E3%83%B3"
+ },
+ {
+  "id": "kobeya_kitchen_アトレ吉祥寺店",
+  "chain": "神戸屋キッチン",
+  "name": "神戸屋キッチン アトレ吉祥寺店",
+  "city": "武蔵野市",
+  "address": "東京都武蔵野市吉祥寺南町1-1-24 アトレ吉祥寺1F",
+  "phone": "0422-22-9440",
+  "hours": "10:00-21:00",
+  "lat": 35.703297,
+  "lng": 139.579697,
+  "is_24h": false,
+  "drive_thru": false,
+  "kids_menu": false,
+  "table_seats": false,
+  "facilities": "駐車場: 有(アトレ駐車場) / テイクアウト / パン / サンドイッチ / 決済: 現金/クレジットカード/電子マネー",
+  "url": "https://www.kobeya.co.jp/locations?brand=%E7%A5%9E%E6%88%B8%E5%B1%8B%E3%82%AD%E3%83%83%E3%83%81%E3%83%B3"
+ },
+ {
+  "id": "kobeya_kitchen_アトレ恵比寿店",
+  "chain": "神戸屋キッチン",
+  "name": "神戸屋キッチン アトレ恵比寿店",
+  "city": "渋谷区",
+  "address": "東京都渋谷区恵比寿南1-5-5 アトレ恵比寿3F",
+  "phone": "03-6277-2722",
+  "hours": "8:00-21:00",
+  "lat": 35.647175,
+  "lng": 139.709305,
+  "is_24h": false,
+  "drive_thru": false,
+  "kids_menu": false,
+  "table_seats": false,
+  "facilities": "駐車場: 有(アトレ駐車場) / 決済: 現金/電子マネー/クレジットカード/コード決済",
+  "url": "https://www.kobeya.co.jp/locations?brand=%E7%A5%9E%E6%88%B8%E5%B1%8B%E3%82%AD%E3%83%83%E3%83%81%E3%83%B3"
  },
  {
   "id": "srr_127",

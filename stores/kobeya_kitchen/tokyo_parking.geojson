@@ -1,0 +1,125 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.447174,
+     35.651123
+    ]
+   },
+   "properties": {
+    "id": "kobeya_kitchen_聖蹟桜ケ丘店",
+    "chain": "神戸屋キッチン",
+    "name": "神戸屋キッチン 聖蹟桜ケ丘店",
+    "prefecture": "東京都",
+    "city": "多摩市",
+    "postal_code": "",
+    "address": "東京都多摩市関戸1-10-1 京王百貨店1F",
+    "phone": "042-311-3531",
+    "hours": "月〜土 10:00-20:00 / 日・祝 10:00-19:30",
+    "parking": true,
+    "is_24h": false,
+    "drive_thru": false,
+    "kids_menu": "",
+    "table_seats": "",
+    "takeout_only": false,
+    "facilities": "駐車場: 有(京王百貨店駐車場) / 店内飲食 / テイクアウト / パン / サンドイッチ / 洋菓子 / 決済: 現金/クレジットカード/電子マネー/コード決済",
+    "official_url": "https://www.kobeya.co.jp/locations?brand=%E7%A5%9E%E6%88%B8%E5%B1%8B%E3%82%AD%E3%83%83%E3%83%81%E3%83%B3",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.651123,139.447174"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.620926,
+     35.704803
+    ]
+   },
+   "properties": {
+    "id": "kobeya_kitchen_ルミネ荻窪店",
+    "chain": "神戸屋キッチン",
+    "name": "神戸屋キッチン ルミネ荻窪店",
+    "prefecture": "東京都",
+    "city": "杉並区",
+    "postal_code": "",
+    "address": "東京都杉並区上荻1-7-1 ルミネ荻窪B1F",
+    "phone": "03-5347-0430",
+    "hours": "10:00-20:30",
+    "parking": true,
+    "is_24h": false,
+    "drive_thru": false,
+    "kids_menu": "",
+    "table_seats": "",
+    "takeout_only": true,
+    "facilities": "駐車場: 有(ルミネ駐車場) / テイクアウト / パン / サンドイッチ / 決済: 現金/クレジットカード/電子マネー/コード決済",
+    "official_url": "https://www.kobeya.co.jp/locations?brand=%E7%A5%9E%E6%88%B8%E5%B1%8B%E3%82%AD%E3%83%83%E3%83%81%E3%83%B3",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.704803,139.620926"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.579697,
+     35.703297
+    ]
+   },
+   "properties": {
+    "id": "kobeya_kitchen_アトレ吉祥寺店",
+    "chain": "神戸屋キッチン",
+    "name": "神戸屋キッチン アトレ吉祥寺店",
+    "prefecture": "東京都",
+    "city": "武蔵野市",
+    "postal_code": "",
+    "address": "東京都武蔵野市吉祥寺南町1-1-24 アトレ吉祥寺1F",
+    "phone": "0422-22-9440",
+    "hours": "10:00-21:00",
+    "parking": true,
+    "is_24h": false,
+    "drive_thru": false,
+    "kids_menu": "",
+    "table_seats": "",
+    "takeout_only": true,
+    "facilities": "駐車場: 有(アトレ駐車場) / テイクアウト / パン / サンドイッチ / 決済: 現金/クレジットカード/電子マネー",
+    "official_url": "https://www.kobeya.co.jp/locations?brand=%E7%A5%9E%E6%88%B8%E5%B1%8B%E3%82%AD%E3%83%83%E3%83%81%E3%83%B3",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.703297,139.579697"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.709305,
+     35.647175
+    ]
+   },
+   "properties": {
+    "id": "kobeya_kitchen_アトレ恵比寿店",
+    "chain": "神戸屋キッチン",
+    "name": "神戸屋キッチン アトレ恵比寿店",
+    "prefecture": "東京都",
+    "city": "渋谷区",
+    "postal_code": "",
+    "address": "東京都渋谷区恵比寿南1-5-5 アトレ恵比寿3F",
+    "phone": "03-6277-2722",
+    "hours": "8:00-21:00",
+    "parking": true,
+    "is_24h": false,
+    "drive_thru": false,
+    "kids_menu": "",
+    "table_seats": "",
+    "takeout_only": "",
+    "facilities": "駐車場: 有(アトレ駐車場) / 決済: 現金/電子マネー/クレジットカード/コード決済",
+    "official_url": "https://www.kobeya.co.jp/locations?brand=%E7%A5%9E%E6%88%B8%E5%B1%8B%E3%82%AD%E3%83%83%E3%83%81%E3%83%B3",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.647175,139.709305"
+   }
+  }
+ ]
+}

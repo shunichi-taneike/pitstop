@@ -33,6 +33,7 @@ aws s3 sync . "s3://$BUCKET" --delete \
   --include "site.webmanifest" \
   --include "robots.txt" \
   --include "sitemap.xml" \
+  --include "google*.html" \
   --include "stores.js" \
   --include "stores/*/icon.*"
 
